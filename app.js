@@ -5,7 +5,7 @@ import chalk from 'chalk';
 const inputFolder = 'src';
 const outputFolder = 'opt';
 
-const targetSize = { width: 1920/* ,height: 1920 */ };
+const targetSize ={ width: 1200}; /* { width: 1200 ,height: 630 } */
 const smallSize = 200;
 
 const processImage = async () => {
