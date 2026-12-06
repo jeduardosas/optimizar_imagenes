@@ -1,0 +1,22 @@
+# Dependencias, nunca van a GitHub, se reinstalan con npm install
+node_modules/
+
+# Fotos originales y salidas, son de cada evento, no van al repo
+src/
+webp/
+
+# Carpetas viejas, ya no se usan
+opt/
+png/
+small/
+
+# Archivos de Mac
+.DS_Store
+
+
+
+
+
+
+
+
